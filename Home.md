@@ -1,0 +1,1 @@
+For maintainers of this repository:  a few [notes on how to build the ghpages site](building)
