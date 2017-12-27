@@ -10,4 +10,4 @@
 1.  edit markdown in `src/main/tut`
 1.  start an sbt console: `sbt console`
 2.  at the sbt console, run `tut`
-3.  commit at push the new output in `docs`
+3.  the new output is in `docs`; commit and push these files to publish
